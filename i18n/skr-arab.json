@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Saraiki",
+			"Tauqeerkhansurani"
+		]
+	},
+	"editcountneue": "ترمیم ڳݨتری",
+	"editcountneue-desc": "ورتݨ آلے دیاں ترمیماں دی ڳݨتری لبھیندے",
+	"editcountneue-form-legend": "ترمیم ڳݨتری استفسار کرو",
+	"editcountneue-form-username": "ورتݨ آلا ناں:",
+	"editcountneue-form-submit": "جمع کرواؤ",
+	"editcountneue-result-allnamespaces": "ساریاں ناں جاہواں",
+	"editcountneue-result-count": "ترمیماں دی ڳݨتری",
+	"editcountneue-result-namespace": "ناں جاہ",
+	"editcountneue-result-percentage": "فیصد",
+	"editcountneue-result-heading": "ورتݨ آلے \"$1\" دیاں ترمیماں دی ڳݨتری",
+	"editcountneue-error-userdoesnotexist": "ورتݨ آلا کھاتہ \"$1\" رجسٹرڈ کائنی تے اوندیاں ترمیماں کائنی۔"
+}

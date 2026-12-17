@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+editcount-summary": "ݙتے ڳئے ورتݨ آلیاں دیاں ترمیماں دی ڳݨتری تندیر کرو۔",
+	"apihelp-query+editcount-param-user": "او ورتݨ آلے جیندیاں ترمیماں دی ڳݨتری لبھݨی ہے۔",
+	"apihelp-query+editcount-param-namespace": "صرف انہاں ناں جاہواں وچ تبدیلیاں دی تعداد درج کرو۔",
+	"apihelp-query+editcount-example-user": "ورتݨ آلے <kbd>Example</kbd> دیاں ترمیماں دی ڳݨتری تندیر کرو۔"
+}
